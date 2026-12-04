@@ -1,6 +1,6 @@
 {
-  "last_batch_at": "2026-12-04T01:50:38Z",
-  "last_slot_date": "2026-12-25",
+  "last_batch_at": "2026-12-04T01:52:12Z",
+  "last_slot_date": "2026-12-28",
   "queued": [
     "aquar-001-microbiome-dynamics",
     "aquar-002-kepu-1.1-good-bad-bacteria",
@@ -59,6 +59,7 @@
     "aquar-055-kepu-10.2-brave-refusal",
     "aquar-056-kepu-10.3-wise-choice",
     "aquar-057-kepu-10.4-ease-as-before",
-    "aquar-058-kepu-10.5-commitment"
+    "aquar-058-kepu-10.5-commitment",
+    "aquar-059-investment-mockup-a"
   ]
 }
