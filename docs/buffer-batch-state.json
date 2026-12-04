@@ -1,6 +1,6 @@
 {
-  "last_batch_at": "2026-11-09T01:25:25Z",
-  "last_slot_date": "2026-11-30",
+  "last_batch_at": "2026-12-04T01:50:38Z",
+  "last_slot_date": "2026-12-25",
   "queued": [
     "aquar-001-microbiome-dynamics",
     "aquar-002-kepu-1.1-good-bad-bacteria",
@@ -50,6 +50,15 @@
     "aquar-046-kepu-4.5-body-connection",
     "aquar-047-microclimate",
     "aquar-048-kepu-7.1-concept",
-    "aquar-049-kepu-7.2-taiwan-humidity"
+    "aquar-049-kepu-7.2-taiwan-humidity",
+    "aquar-050-kepu-7.3-smart-microclimate-management",
+    "aquar-051-kepu-7.4-freshness-philosophy",
+    "aquar-052-kepu-7.5-body-sovereignty",
+    "aquar-053-topic-10-repair-to-maintain",
+    "aquar-054-kepu-10.1-long-term-investment",
+    "aquar-055-kepu-10.2-brave-refusal",
+    "aquar-056-kepu-10.3-wise-choice",
+    "aquar-057-kepu-10.4-ease-as-before",
+    "aquar-058-kepu-10.5-commitment"
   ]
 }
